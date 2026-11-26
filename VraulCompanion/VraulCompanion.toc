@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: VraulCompanion
+## Notes: A personal 3D Orc companion for WoW Forever
+## Version: 0.6.1c-alpha
+## SavedVariables: VraulCompanionDB
+Profiles.lua
+Core.lua
